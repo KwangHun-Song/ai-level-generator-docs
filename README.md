@@ -3,7 +3,7 @@
 > Unity Editor 전용 AI 레벨 자동 생성 도구
 > OpenAI API와 Claude CLI 두 가지 백엔드를 지원하는 Match-3 퍼즐 레벨 생성기
 
-https://github.com/user-attachments/assets/54f4e048-d76e-4a29-8ec4-31c081ace52c
+https://github.com/user-attachments/assets/9fdc62d5-76d5-4703-acca-81be172a3d5b
 
 ---
 
